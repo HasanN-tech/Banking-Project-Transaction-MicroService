@@ -9,7 +9,6 @@ The service follows a layered architecture using Spring Boot, Spring Data JPA, H
 Apache Kafka is integrated to enable asynchronous communication with other microservices, supporting event-driven transaction processing and downstream operations such as notifications and audit logging.
 
 ## 🚀 Features
-
 - Deposit money into bank accounts.
 - Withdraw money from bank accounts.
 - Transfer funds between bank accounts.
@@ -28,7 +27,6 @@ Apache Kafka is integrated to enable asynchronous communication with other micro
 - Integration with other banking microservices.
 
 ## 🛠️ Technologies Used
-
 | Technology | Purpose |
 |---|---|
 | Java | Programming Language |
@@ -47,10 +45,7 @@ Apache Kafka is integrated to enable asynchronous communication with other micro
 | Git & GitHub | Version Control |
 
 ## 🏗️ Project Architecture
-
 The application follows a layered architecture:
-
-```text
 Transaction-MicroService
           |
           v
@@ -80,11 +75,8 @@ Transaction-MicroService
      v           v
 Notification   Audit
   Service      Service
-```
 
 ## 📂 Package Structure
-
-```text
 com.hasan
     |
     |-- controller
@@ -98,17 +90,13 @@ com.hasan
     |-- producer
     |-- consumer
     |-- TransactionServiceApplication.java
-```
 
 *Note: The package structure represents the logical organization of the application. Adjust it according to your actual project.*
 
 ## 🗄️ Database Configuration
-
 The application uses MySQL as its primary database for storing transaction records.
 
 Configure the following properties in `application.properties`:
-
-```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/transaction_db
 spring.datasource.username=root
 spring.datasource.password=YOUR_PASSWORD
@@ -116,17 +104,13 @@ spring.datasource.password=YOUR_PASSWORD
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.format_sql=true
-```
 
 **Note:** Replace the database username, password, and database name according to your local configuration.
 
 ## 📨 Apache Kafka Integration
-
 Apache Kafka is integrated to support asynchronous communication between banking microservices.
 
 ### Event Flow
-
-```text
 Transaction Service
         |
         v
@@ -142,12 +126,9 @@ Notification Service   Audit Service
         |                  |
         v                  v
   Notifications       Audit Records
-```
 
 ### Kafka Events
-
 Examples of transaction events:
-
 - MONEY_DEPOSITED
 - MONEY_WITHDRAWN
 - MONEY_TRANSFERRED
@@ -157,9 +138,7 @@ Examples of transaction events:
 Kafka helps decouple transaction processing from downstream notification and audit operations.
 
 ## ⚙️ Prerequisites
-
 Before running the application, ensure the following are installed:
-
 - JDK 17 or above
 - Maven
 - MySQL Server
@@ -170,42 +149,25 @@ Before running the application, ensure the following are installed:
 ## ▶️ How to Run the Project
 
 ### Step 1: Clone the Repository
-
-```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
-```
 
 ### Step 2: Navigate to the Project Directory
-
-```bash
 cd Banking-Project-Transaction-MicroService
-```
 
 ### Step 3: Create the MySQL Database
-
-```sql
 CREATE DATABASE transaction_db;
-```
 
 ### Step 4: Configure Database Credentials
-
 Update your MySQL credentials in `application.properties`.
 
 ### Step 5: Start Apache Kafka
-
 Ensure your Kafka broker is running and the configured Kafka bootstrap server is accessible.
 
 ### Step 6: Build the Application
-
-```bash
 mvn clean install
-```
 
 ### Step 7: Run the Application
-
-```bash
 mvn spring-boot:run
-```
 
 The Transaction Microservice will start on the configured application port.
 
@@ -226,11 +188,8 @@ The Transaction Microservice will start on the configured application port.
 *Note: Update the endpoint paths according to your actual controller mappings.*
 
 ## 🧪 API Testing
-
 All REST APIs can be tested using Postman.
-
 Test the following scenarios:
-
 - Depositing money into an account.
 - Withdrawing money from an account.
 - Transferring funds between accounts.
@@ -243,11 +202,8 @@ Test the following scenarios:
 - Verifying notification and audit event consumption.
 
 ## ⚠️ Exception Handling
-
 The application implements centralized exception handling to manage application errors consistently.
-
 Examples:
-
 - TransactionNotFoundException
 - InsufficientBalanceException
 - InvalidTransactionException
@@ -257,9 +213,7 @@ Examples:
 - GlobalExceptionHandler
 
 ## 🎯 Learning Outcomes
-
 Through this project, I gained practical experience in:
-
 - Developing banking microservices using Spring Boot.
 - Implementing deposit, withdrawal, and fund transfer operations.
 - Integrating MySQL using Spring Data JPA and Hibernate.
@@ -273,13 +227,7 @@ Through this project, I gained practical experience in:
 - Managing source code using Git and GitHub.
 
 ## 👨‍💻 Developer
-
 **Mohd Hasan**
-
 Java Backend Developer | Spring Boot | Microservices | MySQL | Apache Kafka
-
-GitHub: [Your GitHub Profile](https://github.com/)
-
----
 
 ⭐ If you find this project useful, feel free to star the repository!
