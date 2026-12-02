@@ -147,7 +147,6 @@ Before running the application, ensure the following are installed:
 - Postman (for API testing)
 
 ## ▶️ How to Run the Project
-
 ### Step 1: Clone the Repository
 git clone YOUR_GITHUB_REPOSITORY_URL
 
