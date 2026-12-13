@@ -226,7 +226,6 @@ Through this project, I gained practical experience in:
 - Managing source code using Git and GitHub.
 
 ## 👨‍💻 Developer
-**Mohd Hasan**
-Java Backend Developer | Spring Boot | Microservices | MySQL | Apache Kafka
+**Mohd Hasan** Java Backend Developer | Spring Boot | Microservices | MySQL | Apache Kafka
 
 ⭐ If you find this project useful, feel free to star the repository!
