@@ -1,9 +1,7 @@
 package com.hasan.DTO;
 
 import java.math.BigDecimal;
-
 import org.springframework.stereotype.Component;
-
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
